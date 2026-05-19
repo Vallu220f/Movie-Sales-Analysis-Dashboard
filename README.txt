@@ -1,5 +1,12 @@
-The Movie Sales Analysis Dashboard is an interactive Business Intelligence project developed using Power BI to analyze movie industry data and generate actionable insights related to revenue, genres, audience engagement, runtime optimization, and market trends.
+The Movie Sales Analysis Dashboard is a Business Intelligence project developed using Power BI to analyze movie industry data and uncover insights related to revenue generation, audience engagement, genre performance, runtime optimization, and market trends.
 
-The entertainment industry produces hundreds of movies every year, making it difficult for studios to identify which factors truly contribute to financial success. This project focuses on transforming raw movie data into meaningful visualizations that help understand the relationship between genre popularity, audience engagement, movie runtime, and box office performance.
+The project transforms raw movie data into interactive dashboards and visual reports that help understand what factors contribute to a movie’s commercial success. By combining data visualization with analytical thinking, this project demonstrates how businesses can use data to make smarter strategic decisions.
 
-The dashboard enables stakeholders to make data-driven decisions regarding movie production, marketing strategies, investment planning, and release timing.
+Project Goals:
+This dashboard was created to:
+✅ Identify the highest revenue-generating movie genres
+✅ Analyze the relationship between movie runtime and revenue
+✅ Compare audience popularity with critic ratings
+✅ Evaluate top-performing directors and actors
+✅ Track yearly movie industry trends
+✅ Build an interactive dashboard for business decision-making
